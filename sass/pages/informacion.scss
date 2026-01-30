@@ -1,0 +1,38 @@
+//variables
+@use "../_utilities/variables" as *;
+//mixin
+@use "../_utilities/mixin" as *;
+
+ /* estilo para div */
+
+ div{
+    display: flex;
+    justify-content: center;
+ }
+
+ /* estilo para header */
+
+ .link{
+    justify-content: center;
+    margin-left: 30px;
+ }
+
+  /* estilo para main */
+  main{
+    display: grid;
+    gap: 20px;
+    .texto{
+        @include texto;
+        p{
+            span{
+                display: block;
+            }
+        }
+    }
+    .texto2{
+        @include texto;
+    }
+    .texto3{
+        @include texto;
+    }
+  }

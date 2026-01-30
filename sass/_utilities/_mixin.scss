@@ -1,0 +1,13 @@
+//mixin con parametros
+
+@mixin medidas($gap, $margin-right,){
+    gap: $gap;
+    margin-right: $margin-right;
+}
+
+//mixin sin parametros 
+
+@mixin texto{
+    justify-content: center;
+    align-items: center;
+}
