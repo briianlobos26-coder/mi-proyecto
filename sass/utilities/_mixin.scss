@@ -1,8 +1,9 @@
 //mixin con parametros
 
-@mixin medidas($gap, $margin-right,){
+@mixin medidas($gap, $margin, $padding){
     gap: $gap;
-    margin-right: $margin-right;
+    margin-right: $margin;
+    padding: $padding;
 }
 
 //mixin sin parametros 
